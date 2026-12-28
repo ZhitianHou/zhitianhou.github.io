@@ -1,11 +1,11 @@
 # 手动核对 Google Scholar 后修改引用数和 updated 日期。
-# 2026-12-14 从 Google Scholar 个人主页核对。
-updated: "2026-12-14"
-citedby: 51
+# 2026-12-28 从 Google Scholar 个人主页核对。
+updated: "2026-12-28"
+citedby: 54
 publications:
   "ma9gcQsAAAAJ:zYLM7Y9cAGgC":
     title: "Large Language Models Meet Legal Artificial Intelligence: A Survey"
-    num_citations: 29
+    num_citations: 30
   "ma9gcQsAAAAJ:UeHWp8X0CEIC":
     title: "Infi-Med: Low-Resource Medical MLLMs with Robust Reasoning Evaluation"
     num_citations: 7
@@ -20,7 +20,7 @@ publications:
     num_citations: 1
   "ma9gcQsAAAAJ:LkGwnXOMwfcC":
     title: "Evaluating Counterfactual Sensitivity to Patient Information in Medication-Safety Reasoning"
-    num_citations: 2
+    num_citations: 4
   # 此论文未出现在本次页面中，保留旧记录；此条引用数未重新核实。
   "ma9gcQsAAAAJ:_FxGoFyzp5QC":
     title: "PMC-InterCPT: Rethinking Biomedical Interleaved Data for Multimodal Continued Pretraining"
@@ -42,13 +42,16 @@ publications:
     num_citations: 0
   "ma9gcQsAAAAJ:0EnyYjriUFMC":
     title: "Patient-specific rubric-based evaluation of large language models across longitudinal cancer care"
-    num_citations: 2
+    num_citations: 1
   "ma9gcQsAAAAJ:5nxA0vEk-isC":
     title: "NPCBench: A Clinical Apprenticeship Benchmark for Multimodal Care-Pathway Reasoning in Nasopharyngeal Carcinoma"
-    num_citations: 0
+    num_citations: 1
   "ma9gcQsAAAAJ:8k81kl-MbHgC":
     title: "NPCBench: A Clinical Apprenticeship Benchmark for Guideline-Constrained Care-Pathway Reasoning in Nasopharyngeal Carcinoma"
-    num_citations: 1
+    num_citations: 0
   "ma9gcQsAAAAJ:MXK_kJrjxJIC":
     title: "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence"
+    num_citations: 1
+  "ma9gcQsAAAAJ:3fE2CSJIrl8C":
+    title: "DeepSWE-Pro: Can Coding Agents Complete Long-Horizon Tasks with Interdependent Requirements?"
     num_citations: 0
